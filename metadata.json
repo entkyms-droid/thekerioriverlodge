@@ -1,0 +1,5 @@
+{
+  "name": "Kerio River Lodge",
+  "description": "A modern, responsive website for The Kerio River Lodge, a scenic riverside retreat in Kerio Valley, Kenya, featuring accommodation details, facilities, and booking options.",
+  "requestFramePermissions": ["geolocation"]
+}

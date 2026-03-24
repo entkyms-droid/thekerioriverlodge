@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Accurate Logo Palette */
+  --color-primary: #004d26;       /* Dark Green from "LODGE" */
+  --color-primary-light: #228b22; /* Vibrant Green from leaves */
+  --color-secondary: #a4c639;     /* Lime Green from the hill */
+  --color-accent: #ff8c00;        /* Golden Orange from the sun */
+  --color-brown: #8b4513;         /* Brown from tree/river */
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
